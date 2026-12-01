@@ -1,5 +1,5 @@
 /**
- * 商户微信支付宝ID查询 - 示例
+ * 商户AT商户号查询 - 示例
  *
  * @Author sdk-generator
  * @Description 汇付天下
@@ -27,6 +27,8 @@ func V2MerchantBusiMercodeQueryRequestDemo() {
         ReqSeqId:tool.GetReqSeqId(),
         // 入驻通道类型
         PayWay:"A",
+        // 费率类型
+        FeeType:"02",
     }
     // 设置非必填字段
 	dgReq.ExtendInfos = getExtendInfos()
@@ -50,8 +52,6 @@ func V2MerchantBusiMercodeQueryRequestDemo() {
 func getExtendInfos() map[string]interface{} {
     // 设置非必填字段
     extendInfoMap := make(map[string]interface{})
-    // 费率类型
-    extendInfoMap["fee_type"] = "02"
     return extendInfoMap
 }
 

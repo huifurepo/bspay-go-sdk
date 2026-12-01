@@ -15,6 +15,11 @@ const BASE_API_TEST_URL_V2 = "https://spin-test.cloudpnr.com"
 // 以下为接口uri
 
 /**
+ * 支付宝分期前置营销接口
+ */
+const V3_MARKETING_PRE_QUERY = "/v3/marketing/pre/query"
+
+/**
  * 开票商品修改
  */
 const V2_INVOICE_MANAGE_GOODS_MODIFY = "/v2/invoice/manage/goods/modify"
@@ -1540,7 +1545,7 @@ const V2_MERCHANT_BASICDATA_ENT = "/v2/merchant/basicdata/ent"
 const V2_MERCHANT_BASICDATA_INDV = "/v2/merchant/basicdata/indv"
 
 /**
- * 商户微信支付宝ID查询
+ * 商户AT商户号查询
  */
 const V2_MERCHANT_BUSI_MERCODE_QUERY = "/v2/merchant/busi/mercode/query"
 

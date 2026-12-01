@@ -28,11 +28,11 @@ func V2MerchantBusiOpenRequestDemo() {
         // 直属渠道号该商户进件完成后归属的渠道商huifu_id； ；&lt;br/&gt;sys_id主体为渠道商时填写； &lt;br/&gt;sys_id主体为总部商户时选填；&lt;br/&gt; &lt;font color&#x3D;&quot;green&quot;&gt;示例值：6666000123123123&lt;/font&gt;
         UpperHuifuId:"6666000003080000",
         // 签约人jsonObject字符串；agreement_info中选择电子签约时必填；个人商户填本人信息。
-        // SignUserInfo:getE25f19c18b06458a84e90c767340aae5(),
+        // SignUserInfo:get792e02d658c341b1Bcc728f4b014d0a3(),
         // 线上业务类型编码基本信息入驻接口中scene_type&#x3D;ONLINE/ALL时必填；&lt;br/&gt;开通以下业务快捷、网银、余额支付Pro版、银行大额转账、分账比例&gt;30%、代扣需要提供补充材料，参见[线上业务类型编码及补充材料说明](https://cloudpnrcdn.oss-cn-shanghai.aliyuncs.com/opps/api/prod/download_file/kyc/KYC-%E7%BA%BF%E4%B8%8A%E4%B8%9A%E5%8A%A1%E7%B1%BB%E5%9E%8B%E7%BC%96%E7%A0%81%E5%8F%8A%E8%A1%A5%E5%85%85%E6%9D%90%E6%96%99%E8%AF%B4%E6%98%8E.xlsx)；材料通过[图片上传接口](https://paas.huifu.com/open/doc/api/#/shgl/shjj/api_shjj_shtpsc)上传&lt;font color&#x3D;&quot;green&quot;&gt;示例值：H7999AL&lt;/font&gt;
         // OnlineBusiType:"test",
         // *协议信息实体*jsonObject字符串；[签约协议材料说明](https://cloudpnrcdn.oss-cn-shanghai.aliyuncs.com/opps/api/prod/download_file/kyc/KYC-%E5%95%86%E6%88%B7%E5%90%88%E5%90%8C%E7%AD%BE%E7%BA%A6%E8%A7%84%E5%88%99.xlsx) &lt;br/&gt;若未签署过协议的情况下，调用该接口时必填；&lt;br/&gt;若已签署过纸质或电子协议下，调用该接口时必填，且只可以选择纸质或电子协议；&lt;br/&gt;若已签署过挂网协议下，调用该接口时，选填。
-        AgreementInfo:getE32c4eeb800f4ce5Bf800cd4c6c521eb(),
+        AgreementInfo:get604bc7f2F78e4603Bc6dB2ee4d7ac970(),
         // 代扣场景withhold_flag开通需填写 1:权益投流(订阅),2:非权益投流(订阅),3:保险缴纳,4:道路通行费(ETC),5:公共事业(水电煤)缴费,6:物业缴费
         // WithholdPayScene:"test",
     }
@@ -75,37 +75,37 @@ func getExtendInfos() map[string]interface{} {
     // 交易手续费外扣时的账户类型
     extendInfoMap["out_fee_acct_type"] = ""
     // 支付宝配置对象
-    extendInfoMap["ali_conf_list"] = get7d58859aFb1546d38b522646bce55694()
+    extendInfoMap["ali_conf_list"] = getF194b40d041f4e43Bd9c95200cc06a8c()
     // 支付宝直连配置对象
-    // extendInfoMap["ali_zl_conf"] = get15c990fc1d864ebd92204b971abb3149()
+    // extendInfoMap["ali_zl_conf"] = getA9bd037c8dba4090AfdeDb2f7938eb51()
     // 开通支付宝预授权
     extendInfoMap["alipay_pre_auth_flag"] = "N"
     // 微信配置对象
-    extendInfoMap["wx_conf_list"] = get47795907D32b47e08decBdad10841caa()
+    extendInfoMap["wx_conf_list"] = getA551fff8B61b402d8adeCce7e47e444a()
     // 微信直连配置对象
-    // extendInfoMap["wx_zl_conf"] = get327bb7c4B12d4fd9Aac51ea40b5bcc98()
+    // extendInfoMap["wx_zl_conf"] = getA3184e615866409f91645054a2a68fc8()
     // 开通微信预授权
     extendInfoMap["wechatpay_pre_auth_flag"] = "N"
     // 银联二维码配置
-    extendInfoMap["union_conf_list"] = get0af3ed153890478d8f5e126e6fc76397()
+    extendInfoMap["union_conf_list"] = getB50ba57d5e7945a5B0592c642f7bb1e3()
     // 银行卡业务配置
-    extendInfoMap["bank_card_conf"] = get9fee701f47964a699fb09cc6151a9f97()
+    extendInfoMap["bank_card_conf"] = get68e9f1ccE3374b7eBd5a8229edd3d181()
     // 线上费率配置
-    // extendInfoMap["online_fee_conf_list"] = get37497f486a6b4ed1B0e60f614e7ef809()
+    // extendInfoMap["online_fee_conf_list"] = getB3cd0eadEc1f4d8391205861c529f2da()
     // 线上手续费承担方配置
-    // extendInfoMap["online_pay_fee_conf_list"] = get1c13d1c50e5c4d9aA058Bb738b883d02()
+    // extendInfoMap["online_pay_fee_conf_list"] = getD42777f6C9254f8692e13d940a2aa11e()
     // 运营媒介
-    // extendInfoMap["online_media_info_list"] = get89cf7183C33d4071A8b18a0ff1f05566()
+    // extendInfoMap["online_media_info_list"] = get3a62767cD2f24063A55e10e5fd57e794()
     // *余额支付配置*
-    extendInfoMap["balance_pay_config"] = get910daf8775be49bbA817Dfbcd564d7eb()
+    extendInfoMap["balance_pay_config"] = get2326b646134d4061A749F9a1241bf278()
     // 全域资金管理配置(华通银行)
-    // extendInfoMap["out_order_funds_config"] = get9cfc23f2044e406c9d83601254af472e()
+    // extendInfoMap["out_order_funds_config"] = get1f56afd652964efc851075cd72ea8fbb()
     // 补贴支付
-    extendInfoMap["combine_pay_config"] = get75ddd726C4334a82A8a61491810d275d()
+    extendInfoMap["combine_pay_config"] = get6a660599Fab149719307Bbd4d9281951()
     // 花呗分期费率配置
-    extendInfoMap["hb_fq_fee_config"] = getB6a95fe3130945af970287625fdbdd9a()
+    extendInfoMap["hb_fq_fee_config"] = get9a9e51e59b4f40b790353ac32f030fcb()
     // 分账配置信息
-    // extendInfoMap["split_conf_info"] = getD4b26c6371c64105B64629590248a455()
+    // extendInfoMap["split_conf_info"] = get1102ec78797a4de8Beb6193e2538034a()
     // 延迟入账开关
     extendInfoMap["delay_flag"] = "Y"
     // 商户开通强制延迟标记
@@ -113,7 +113,7 @@ func getExtendInfos() map[string]interface{} {
     // 使用上级微信、支付宝商户号发起交易
     // extendInfoMap["use_chains_flag"] = ""
     // *补充文件信息*
-    // extendInfoMap["extended_material_list"] = get93eea63e2a1b4b4d93f585e93f5551c4()
+    // extendInfoMap["extended_material_list"] = get5a77708c59d24697Ab928b45de37585e()
     // 开户费用值(元)
     // extendInfoMap["enter_fee"] = ""
     // 开户费用类型
@@ -131,35 +131,35 @@ func getExtendInfos() map[string]interface{} {
     // 交易异步应答地址
     extendInfoMap["recon_resp_addr"] = "http://callback.example.com/sspm/testVirgo"
     // 银联线上收银台
-    // extendInfoMap["uni_app_payment_config"] = get09dfb00816924c02A89b84c38187dc12()
+    // extendInfoMap["uni_app_payment_config"] = getC80a9a8bF81a45748aec2704a4d9fc6b()
     // 资金归集开通标记
     // extendInfoMap["fund_collection_flag"] = ""
     // 代发配置
-    // extendInfoMap["surrogate_config_list"] = getBea353f9B63248a3Bf6fE47377f04719()
+    // extendInfoMap["surrogate_config_list"] = get536cbea645164f7184efA650f9307d87()
     // 大额支付配置
-    // extendInfoMap["large_amt_pay_config"] = getAfeb06c064564cc98d8d79b347a8c14f()
+    // extendInfoMap["large_amt_pay_config"] = getDaa3839eBe0e46b4B21638a6c9547ebd()
     // 统一收银台开关
     // extendInfoMap["half_pay_host_flag"] = ""
     // 代发复核配置
-    // extendInfoMap["agent_recheck_config"] = getCb53226cDca44ebbAe7dE756e1debed2()
+    // extendInfoMap["agent_recheck_config"] = get10c8c47f05b74624895570778181b2b7()
     // 商户开通网银充值开关
     // extendInfoMap["online_recharge_flag"] = ""
     // 是否开通垫资退款
     // extendInfoMap["refund_mend_open_flag"] = ""
     // 捷行付配置
-    extendInfoMap["jxf_conf_info"] = getD674aec115c143c9B71083a74f147d46()
+    extendInfoMap["jxf_conf_info"] = get1fee1440A59b480e8d38814ab6c803ad()
     // 合单支付配置信息
-    // extendInfoMap["merge_pay_config_info"] = get22097dc379e7400895eeC9034f1458da()
+    // extendInfoMap["merge_pay_config_info"] = get3938447437a04efaA90e939ba89afeef()
     // 是否开通账单支付
     // extendInfoMap["bill_payment_flag"] = ""
     // 交易应答返回推送系统号
     // extendInfoMap["recon_resp_sys_id"] = ""
     // 抖音配置对象
-    // extendInfoMap["dy_conf_list"] = get238cd6c60f394f1d838f553192f55a9b()
+    // extendInfoMap["dy_conf_list"] = get74d949849ceb4f5c9c2fD9a0bc88a3ec()
     return extendInfoMap
 }
 
-func getE25f19c18b06458a84e90c767340aae5() string {
+func get792e02d658c341b1Bcc728f4b014d0a3() string {
     dto := make(map[string]interface{})
     // 签约人类型
     // dto["type"] = "test"
@@ -176,7 +176,7 @@ func getE25f19c18b06458a84e90c767340aae5() string {
     return string(dtoByte)
 }
 
-func get9fb8fb989c364d889ae24185bbdf9e68() string {
+func getC38d086a63a1489a883c05880c9dad95() string {
     dto := make(map[string]interface{})
     // 联系人身份证号码
     // dto["id_card_number"] = "test"
@@ -189,7 +189,7 @@ func get9fb8fb989c364d889ae24185bbdf9e68() string {
     return string(dtoByte)
 }
 
-func getE73531c4Fb144dedA0671c46a5b0f489() string {
+func get8c44e8aa67614e4083f62d241248f1c2() string {
     dto := make(map[string]interface{})
     // 证件持有人类型
     // dto["legal_type"] = ""
@@ -216,7 +216,7 @@ func getE73531c4Fb144dedA0671c46a5b0f489() string {
     return string(dtoByte)
 }
 
-func get7854d56f2cf744bbAb80412402e2fdd6() string {
+func getFa3051efF0844c4e984688b7c3e89bfd() string {
     dto := make(map[string]interface{})
     // 是否金融机构
     // dto["finance_institution_flag"] = ""
@@ -229,22 +229,22 @@ func get7854d56f2cf744bbAb80412402e2fdd6() string {
     // 特殊行业id
     // dto["special_category_id"] = ""
     // 联系人信息对象
-    // dto["contact_person_info"] = get9fb8fb989c364d889ae24185bbdf9e68()
+    // dto["contact_person_info"] = getC38d086a63a1489a883c05880c9dad95()
     // 法人身份信息
-    // dto["legal_person_info"] = getE73531c4Fb144dedA0671c46a5b0f489()
+    // dto["legal_person_info"] = get8c44e8aa67614e4083f62d241248f1c2()
 
     dtoByte, _ := json.Marshal(dto)
     return string(dtoByte)
 }
 
-func get7d58859aFb1546d38b522646bce55694() string {
+func getF194b40d041f4e43Bd9c95200cc06a8c() string {
     dto := make(map[string]interface{})
     // 支付场景
     dto["pay_scene"] = "1"
     // 手续费（%）
     dto["fee_rate"] = "0.38"
     // 实名认证信息is_check_real_name&#x3D;Y时需要填写；jsonObject字符串 &lt;br/&gt;若请求支付宝入驻成功，但实名申请失败需要调用单独的实名接口重新发起实名。
-    // dto["al_real_name_info"] = get7854d56f2cf744bbAb80412402e2fdd6()
+    // dto["al_real_name_info"] = getFa3051efF0844c4e984688b7c3e89bfd()
     // 子渠道号
     dto["pay_channel_id"] = "JQF00001"
     // 最低收取手续费（元）
@@ -259,7 +259,7 @@ func get7d58859aFb1546d38b522646bce55694() string {
     return string(dtoByte)
 }
 
-func get57a370c877a74d22899b9d388a709008() string {
+func get1649c0429af04f7a8d2b128c1e1af6c5() string {
     dto := make(map[string]interface{})
     // 文件类型
     // dto["file_type"] = "test"
@@ -271,7 +271,7 @@ func get57a370c877a74d22899b9d388a709008() string {
     return string(dtoByte)
 }
 
-func get15c990fc1d864ebd92204b971abb3149() string {
+func getA9bd037c8dba4090AfdeDb2f7938eb51() string {
     dto := make(map[string]interface{})
     // 申请类型
     // dto["apply_type"] = "test"
@@ -280,7 +280,7 @@ func get15c990fc1d864ebd92204b971abb3149() string {
     // 服务费率仅支持渠道商。平台商户调用不支持该字段服务费率（%），0.38~3之间，精确到0.01。&lt;font color&#x3D;&quot;green&quot;&gt;示例值：0.06&lt;/font&gt;
     // dto["fee_rate"] = "test"
     // 文件列表
-    // dto["file_list"] = get57a370c877a74d22899b9d388a709008()
+    // dto["file_list"] = get1649c0429af04f7a8d2b128c1e1af6c5()
     // 联系人姓名
     // dto["contact_name"] = ""
     // 联系人手机号
@@ -302,7 +302,7 @@ func get15c990fc1d864ebd92204b971abb3149() string {
     return string(dtoByte)
 }
 
-func getFcc7c2355a504da9B97bDa7aee6e60e6() string {
+func get3cf779203c284121A016463654b351b4() string {
     dto := make(map[string]interface{})
     // 联系人姓名联系人类型contact_type&#x3D;SUPER时必填。示例值：张三
     // dto["name"] = "test"
@@ -333,14 +333,14 @@ func getFcc7c2355a504da9B97bDa7aee6e60e6() string {
     return string(dtoByte)
 }
 
-func get47795907D32b47e08decBdad10841caa() string {
+func getA551fff8B61b402d8adeCce7e47e444a() string {
     dto := make(map[string]interface{})
     // 支付场景
     dto["pay_scene"] = "1"
     // 手续费（%）
     dto["fee_rate"] = "0.38"
     // 实名认证信息实名时需要填写 jsonObject字符串 若请求微信入驻成功，但实名申请失败需要调用单独的实名接口重新发起实名。
-    // dto["wx_real_name_info"] = getFcc7c2355a504da9B97bDa7aee6e60e6()
+    // dto["wx_real_name_info"] = get3cf779203c284121A016463654b351b4()
     // *商户经营类目*
     dto["mcc"] = "111"
     // 费率规则号
@@ -357,7 +357,7 @@ func get47795907D32b47e08decBdad10841caa() string {
     return string(dtoByte)
 }
 
-func get714bb3a58b494d96Ba16D39367fff45a() string {
+func getEc04a4634dcd45ec8d4a72018d2ebf3a() string {
     dto := make(map[string]interface{})
     // 文件类型
     // dto["file_type"] = "test"
@@ -368,7 +368,7 @@ func get714bb3a58b494d96Ba16D39367fff45a() string {
     return string(dtoByte)
 }
 
-func get9c8d917eBd024f45813498f5318558b2() string {
+func get1c37f0a920ab433aA86799e24f21c9ad() string {
     dto := make(map[string]interface{})
     // 联系人类型
     // dto["contact_type"] = "test"
@@ -383,7 +383,7 @@ func get9c8d917eBd024f45813498f5318558b2() string {
     // 联系人电子邮箱
     // dto["contact_email"] = "test"
     // 联系人资料联系人类型为经办人时必填F28-联系人身份证国徽面   F29-联系人身份证人像面F227-微信业务办理授权函&lt;br/&gt;&lt;font color&#x3D;&quot;green&quot;&gt;示例值：&lt;/font&gt;
-    // dto["contact_file_list"] = get714bb3a58b494d96Ba16D39367fff45a()
+    // dto["contact_file_list"] = getEc04a4634dcd45ec8d4a72018d2ebf3a()
     // 证件有效期类型
     // dto["contact_cert_validity_type"] = "test"
     // 证件有效期开始日期
@@ -395,7 +395,7 @@ func get9c8d917eBd024f45813498f5318558b2() string {
     return string(dtoByte)
 }
 
-func get5225bfcf4e2a49998395Eab45146d02e() string {
+func get36b0dc012e2d4c0f919483ff2cc9ce5e() string {
     dto := make(map[string]interface{})
     // 文件类型
     // dto["file_type"] = "test"
@@ -407,7 +407,7 @@ func get5225bfcf4e2a49998395Eab45146d02e() string {
     return string(dtoByte)
 }
 
-func get5357b7940cfb45e18cadE946a4d2af8f() string {
+func get146d11e071fb40199ff3Cc075138ccde() string {
     dto := make(map[string]interface{})
     // 证件类型
     // dto["ubo_cert_type"] = "test"
@@ -422,7 +422,7 @@ func get5357b7940cfb45e18cadE946a4d2af8f() string {
     // 证件有效期开始日期
     // dto["ubo_cert_begin_date"] = "test"
     // 文件列表
-    // dto["ubo_file_list"] = get5225bfcf4e2a49998395Eab45146d02e()
+    // dto["ubo_file_list"] = get36b0dc012e2d4c0f919483ff2cc9ce5e()
     // 证件有效期截止日期
     // dto["ubo_cert_end_date"] = ""
 
@@ -431,18 +431,18 @@ func get5357b7940cfb45e18cadE946a4d2af8f() string {
     return string(dtoByte)
 }
 
-func get4383c4bb2563408a9da866c234f99b39() string {
+func getFd27ab6cB06942ff82aaF9bb53102b14() string {
     dto := make(map[string]interface{})
     // 经营者/法人是否为受益人
     // dto["ubo_type"] = "test"
     // 受益人信息列表jsonArray格式,当ubo_type为Y时可不填
-    // dto["ubo_info_list"] = get5357b7940cfb45e18cadE946a4d2af8f()
+    // dto["ubo_info_list"] = get146d11e071fb40199ff3Cc075138ccde()
 
     dtoByte, _ := json.Marshal(dto)
     return string(dtoByte)
 }
 
-func get5529b8ba872b45a7B3c6D47d0cf3eaaf() string {
+func get3e36844d55c0483e8029A78cf9ac4b19() string {
     dto := make(map[string]interface{})
     // 文件类型
     // dto["file_type"] = "test"
@@ -453,7 +453,7 @@ func get5529b8ba872b45a7B3c6D47d0cf3eaaf() string {
     return string(dtoByte)
 }
 
-func getF5d5083f8a0340c1B1815a18e2a224dc() string {
+func getD787260d58fd460cA587E75d13b91be4() string {
     dto := make(map[string]interface{})
     // 文件类型
     // dto["file_type"] = "test"
@@ -464,7 +464,7 @@ func getF5d5083f8a0340c1B1815a18e2a224dc() string {
     return string(dtoByte)
 }
 
-func getFccb8b67325c4a298ebfA23ce2cbdc2d() interface{} {
+func get0c8404c4Ad7a4f0bA4faBdba7de3b0f4() interface{} {
     dto := make(map[string]interface{})
     // 经营场景类型
     // dto["sales_scenes_type"] = "test"
@@ -493,9 +493,9 @@ func getFccb8b67325c4a298ebfA23ce2cbdc2d() interface{} {
     // 商家企业微信CorpID开通企业微信场景时填入；&lt;font color&#x3D;&quot;green&quot;&gt;示例值：xxxxx&lt;/font&gt;
     // dto["sub_corp_id"] = "test"
     // 文件列表
-    // dto["sales_scenes_file_list"] = getF5d5083f8a0340c1B1815a18e2a224dc()
+    // dto["sales_scenes_file_list"] = getD787260d58fd460cA587E75d13b91be4()
     // 文件列表
-    // dto["fee_rate_file_list"] = get5529b8ba872b45a7B3c6D47d0cf3eaaf()
+    // dto["fee_rate_file_list"] = get3e36844d55c0483e8029A78cf9ac4b19()
     // 门店名称
     // dto["biz_store_name"] = ""
     // 门店省市编码
@@ -506,7 +506,7 @@ func getFccb8b67325c4a298ebfA23ce2cbdc2d() interface{} {
     return dto;
 }
 
-func getD3626949852b49cdAfd770bbba2d946b() string {
+func get22a4c222B8c1486eAcdb94ce5127423a() string {
     dto := make(map[string]interface{})
     // 文件类型
     // dto["file_type"] = "test"
@@ -518,7 +518,7 @@ func getD3626949852b49cdAfd770bbba2d946b() string {
     return string(dtoByte)
 }
 
-func getBb60bbed1abd42d38d096b6de9788f70() interface{} {
+func getF8afc3aa00d243a397c36cc0c46e6f5f() interface{} {
     dto := make(map[string]interface{})
     // 登记证书类型
     // dto["cert_type"] = "test"
@@ -535,14 +535,14 @@ func getBb60bbed1abd42d38d096b6de9788f70() interface{} {
     // 证书有效期开始日期
     // dto["cert_begin_date"] = "test"
     // 文件列表
-    // dto["cert_file_list"] = getD3626949852b49cdAfd770bbba2d946b()
+    // dto["cert_file_list"] = get22a4c222B8c1486eAcdb94ce5127423a()
     // 证书有效期截止日期
     // dto["cert_end_date"] = ""
 
     return dto;
 }
 
-func getB06d7463567b4c56AcfdF9f3ea5c0a19() string {
+func getE9380b0eFd69443fA7f3B4de17f0d36b() string {
     dto := make(map[string]interface{})
     // 账户类型
     // dto["card_type"] = "test"
@@ -565,7 +565,7 @@ func getB06d7463567b4c56AcfdF9f3ea5c0a19() string {
     return string(dtoByte)
 }
 
-func getEa36dba15d384c329c9d2cd9f7f3b4d5() interface{} {
+func getC7264b23F27c4067B91fD9341685b5ea() interface{} {
     dto := make(map[string]interface{})
     // 申请服务
     // dto["service_code"] = "test"
@@ -580,7 +580,7 @@ func getEa36dba15d384c329c9d2cd9f7f3b4d5() interface{} {
     return dtoList
 }
 
-func getDb37f24215e74359Ac5e5e3ec86b8695() string {
+func getEd070c440bda4e93994fCa5590516894() string {
     dto := make(map[string]interface{})
     // 文件类型
     // dto["file_type"] = "test"
@@ -592,34 +592,34 @@ func getDb37f24215e74359Ac5e5e3ec86b8695() string {
     return string(dtoByte)
 }
 
-func get327bb7c4B12d4fd9Aac51ea40b5bcc98() string {
+func getA3184e615866409f91645054a2a68fc8() string {
     dto := make(map[string]interface{})
     // 微信子商户号微信支付分配的子商户号；&lt;font color&#x3D;&quot;green&quot;&gt;示例值：1632157057&lt;/font&gt;
     // dto["sub_mch_id"] = "test"
     // 联系人信息jsonObject字符串,新增时必填
-    // dto["contact_info"] = get9c8d917eBd024f45813498f5318558b2()
+    // dto["contact_info"] = get1c37f0a920ab433aA86799e24f21c9ad()
     // 最终受益人信息jsonObject字符串，商户类型为企业时，微信侧必填。（如果基本信息里有的话，可以不传取 huifu_id 对应的信息）。新增时填入
-    // dto["ubo_info"] = get4383c4bb2563408a9da866c234f99b39()
+    // dto["ubo_info"] = getFd27ab6cB06942ff82aaF9bb53102b14()
     // 经营场景jsonObject字符串，新增时填入
-    // dto["sales_info"] = getFccb8b67325c4a298ebfA23ce2cbdc2d()
+    // dto["sales_info"] = get0c8404c4Ad7a4f0bA4faBdba7de3b0f4()
     // 特殊主体登记证书jsonObject字符串，商户营业执照类型为政府机关/事业单位/其他组织时，传入相应信息。新增时需填入
-    // dto["certificate_info"] = getBb60bbed1abd42d38d096b6de9788f70()
+    // dto["certificate_info"] = getF8afc3aa00d243a397c36cc0c46e6f5f()
     // 银行账户信息jsonObject字符串，该字段不填时，取商户在汇付系统录入的结算账号信息。新增或修改时填入，修改时必填
-    // dto["wx_card_info"] = getB06d7463567b4c56AcfdF9f3ea5c0a19()
+    // dto["wx_card_info"] = getE9380b0eFd69443fA7f3B4de17f0d36b()
     // 配置集合对指定的sub_mch_id做配置
-    // dto["wx_zl_pay_conf_list"] = getEa36dba15d384c329c9d2cd9f7f3b4d5()
+    // dto["wx_zl_pay_conf_list"] = getC7264b23F27c4067B91fD9341685b5ea()
     // 操作类型ADD-新增， UPDATE-修改， 默认新增；&lt;font color&#x3D;&quot;green&quot;&gt;示例值：ADD&lt;/font&gt;
     // dto["operate_type"] = "test"
     // 补充说明信息
     // dto["business_addition_msg"] = ""
     // 补充说明文件列表
-    // dto["addition_file_list"] = getDb37f24215e74359Ac5e5e3ec86b8695()
+    // dto["addition_file_list"] = getEd070c440bda4e93994fCa5590516894()
 
     dtoByte, _ := json.Marshal(dto)
     return string(dtoByte)
 }
 
-func get0af3ed153890478d8f5e126e6fc76397() string {
+func getB50ba57d5e7945a5B0592c642f7bb1e3() string {
     dto := make(map[string]interface{})
     // 借记卡手续费（%）
     // dto["debit_fee_rate"] = "test"
@@ -637,7 +637,7 @@ func get0af3ed153890478d8f5e126e6fc76397() string {
     return string(dtoByte)
 }
 
-func get9fee701f47964a699fb09cc6151a9f97() string {
+func get68e9f1ccE3374b7eBd5a8229edd3d181() string {
     dto := make(map[string]interface{})
     // 借记卡手续费（%）
     dto["debit_fee_rate"] = "0.38"
@@ -662,7 +662,7 @@ func get9fee701f47964a699fb09cc6151a9f97() string {
     return string(dtoByte)
 }
 
-func get37497f486a6b4ed1B0e60f614e7ef809() string {
+func getB3cd0eadEc1f4d8391205861c529f2da() string {
     dto := make(map[string]interface{})
     // 业务类型
     // dto["fee_type"] = "test"
@@ -690,7 +690,7 @@ func get37497f486a6b4ed1B0e60f614e7ef809() string {
     return string(dtoByte)
 }
 
-func get1c13d1c50e5c4d9aA058Bb738b883d02() string {
+func getD42777f6C9254f8692e13d940a2aa11e() string {
     dto := make(map[string]interface{})
     // 业务类型
     // dto["pay_type"] = ""
@@ -706,7 +706,7 @@ func get1c13d1c50e5c4d9aA058Bb738b883d02() string {
     return string(dtoByte)
 }
 
-func get89cf7183C33d4071A8b18a0ff1f05566() string {
+func get3a62767cD2f24063A55e10e5fd57e794() string {
     dto := make(map[string]interface{})
     // *运营媒介类型*
     // dto["media_type"] = "test"
@@ -746,7 +746,7 @@ func get89cf7183C33d4071A8b18a0ff1f05566() string {
     return string(dtoByte)
 }
 
-func get475a69db90b0457eBec7Bb34e666d973() string {
+func getF56a1f6401f944feA51899282bc65ae8() string {
     dto := make(map[string]interface{})
     // *业务模式说明*请详细说明商户的业务模式，包括不限于（业务参与方、各方的权利及义务关系等）。最大500个汉字，仅Pro版时必填&lt;br/&gt;&lt;font color&#x3D;&quot;green&quot;&gt;示例值：商户向企业采购产品，并将其展示在其电商平台上，用户注册后购买其产品，产品主要有家电、服饰、鞋帽等，用户购买产品的资金作为商户所得，商户根据订单情况进行物流配送。&lt;/font&gt;
     // dto["busi_instruction"] = "test"
@@ -759,12 +759,12 @@ func get475a69db90b0457eBec7Bb34e666d973() string {
     return string(dtoByte)
 }
 
-func get910daf8775be49bbA817Dfbcd564d7eb() string {
+func get2326b646134d4061A749F9a1241bf278() string {
     dto := make(map[string]interface{})
     // *业务模式*
     // dto["balance_model"] = "test"
     // 业务情况说明
-    // dto["description_info"] = get475a69db90b0457eBec7Bb34e666d973()
+    // dto["description_info"] = getF56a1f6401f944feA51899282bc65ae8()
     // 手续费(%)
     dto["fee_rate"] = "2"
     // 手续费（固定/元）
@@ -784,7 +784,7 @@ func get910daf8775be49bbA817Dfbcd564d7eb() string {
     return string(dtoByte)
 }
 
-func get4ba720bf7b0d4e5d91d0F650fc2d20ff() string {
+func get798e72ddB27d42cb80b7Cd7086bf68bd() string {
     dto := make(map[string]interface{})
     // 支行联行号card_type为0时必填，参考：[银行支行编码](https://paas.huifu.com/open/doc/api/#/csfl/api_csfl_yhzhbm)；&lt;font color&#x3D;&quot;green&quot;&gt;示例值：102290026507&lt;/font&gt;
     // dto["branch_code"] = "test"
@@ -821,7 +821,7 @@ func get4ba720bf7b0d4e5d91d0F650fc2d20ff() string {
     return string(dtoByte)
 }
 
-func get61ce13168d314067B21c43d5d8f0508f() string {
+func getCa4bca73Cc9b459180b73f6201e270f5() string {
     dto := make(map[string]interface{})
     // 开户手续费(元)
     // dto["fee_fix_amt"] = "test"
@@ -834,7 +834,7 @@ func get61ce13168d314067B21c43d5d8f0508f() string {
     return string(dtoByte)
 }
 
-func get9cfc23f2044e406c9d83601254af472e() string {
+func get1f56afd652964efc851075cd72ea8fbb() string {
     dto := make(map[string]interface{})
     // 自动入账开关
     // dto["out_order_auto_acct_flag"] = "test"
@@ -851,9 +851,9 @@ func get9cfc23f2044e406c9d83601254af472e() string {
     // 交易手续费外扣汇付ID
     // dto["out_fee_huifuid"] = ""
     // 全域资金开户银行卡信息
-    // dto["out_order_acct_card"] = get4ba720bf7b0d4e5d91d0F650fc2d20ff()
+    // dto["out_order_acct_card"] = get798e72ddB27d42cb80b7Cd7086bf68bd()
     // 全域资金开户手续费
-    // dto["out_order_acct_open_fees"] = get61ce13168d314067B21c43d5d8f0508f()
+    // dto["out_order_acct_open_fees"] = getCa4bca73Cc9b459180b73f6201e270f5()
     // 全域支付业务模式
     // dto["business_model"] = ""
 
@@ -861,7 +861,7 @@ func get9cfc23f2044e406c9d83601254af472e() string {
     return string(dtoByte)
 }
 
-func get75ddd726C4334a82A8a61491810d275d() string {
+func get6a660599Fab149719307Bbd4d9281951() string {
     dto := make(map[string]interface{})
     // 是否交易手续费外扣
     // dto["out_fee_flag"] = "test"
@@ -878,7 +878,7 @@ func get75ddd726C4334a82A8a61491810d275d() string {
     return string(dtoByte)
 }
 
-func getB6a95fe3130945af970287625fdbdd9a() string {
+func get9a9e51e59b4f40b790353ac32f030fcb() string {
     dto := make(map[string]interface{})
     // 花呗收单分期3期（%）分期费率不为空时，收单费率必填，大于0，保留2位小数，不小于渠道商成本；&lt;font color&#x3D;&quot;green&quot;&gt;示例值：1.0&lt;/font&gt;代表费率为1.00%
     dto["acq_three_period"] = "1.30"
@@ -905,7 +905,7 @@ func getB6a95fe3130945af970287625fdbdd9a() string {
     return string(dtoByte)
 }
 
-func getB3af0c835c44455d9efd71ebf50b0e6d() string {
+func getCffe8afeB4e84edeA2523bdfce488036() string {
     dto := make(map[string]interface{})
     // 分账比例
     // dto["fee_rate"] = "test"
@@ -917,7 +917,7 @@ func getB3af0c835c44455d9efd71ebf50b0e6d() string {
     return string(dtoByte)
 }
 
-func get9ada8d46Ab9546beB369Ae86269c22d9() string {
+func getC3016bdbB9e24deb9228Db7a57788625() string {
     dto := make(map[string]interface{})
     // *业务模式说明*
     // dto["busi_instruction"] = "test"
@@ -930,7 +930,7 @@ func get9ada8d46Ab9546beB369Ae86269c22d9() string {
     return string(dtoByte)
 }
 
-func getD4b26c6371c64105B64629590248a455() string {
+func get1102ec78797a4de8Beb6193e2538034a() string {
     dto := make(map[string]interface{})
     // 分账开关
     // dto["div_flag"] = "test"
@@ -941,7 +941,7 @@ func getD4b26c6371c64105B64629590248a455() string {
     // 分账模式
     // dto["scene"] = "test"
     // 分账明细
-    // dto["acct_split_bunch_list"] = getB3af0c835c44455d9efd71ebf50b0e6d()
+    // dto["acct_split_bunch_list"] = getCffe8afeB4e84edeA2523bdfce488036()
     // 生效类型
     // dto["start_type"] = ""
     // 手续费外扣开关
@@ -955,13 +955,13 @@ func getD4b26c6371c64105B64629590248a455() string {
     // 固定手续费
     // dto["per_amt"] = ""
     // 业务情况说明
-    // dto["split_ext_info"] = get9ada8d46Ab9546beB369Ae86269c22d9()
+    // dto["split_ext_info"] = getC3016bdbB9e24deb9228Db7a57788625()
 
     dtoByte, _ := json.Marshal(dto)
     return string(dtoByte)
 }
 
-func get93eea63e2a1b4b4d93f585e93f5551c4() string {
+func get5a77708c59d24697Ab928b45de37585e() string {
     dto := make(map[string]interface{})
     // *文件id*
     // dto["file_id"] = "test"
@@ -973,7 +973,7 @@ func get93eea63e2a1b4b4d93f585e93f5551c4() string {
     return string(dtoByte)
 }
 
-func getE32c4eeb800f4ce5Bf800cd4c6c521eb() string {
+func get604bc7f2F78e4603Bc6dB2ee4d7ac970() string {
     dto := make(map[string]interface{})
     // *协议类型*
     dto["agreement_type"] = "0"
@@ -992,7 +992,7 @@ func getE32c4eeb800f4ce5Bf800cd4c6c521eb() string {
     return string(dtoByte)
 }
 
-func get09dfb00816924c02A89b84c38187dc12() string {
+func getC80a9a8bF81a45748aec2704a4d9fc6b() string {
     dto := make(map[string]interface{})
     // 借记手续费（%）借记卡费率与贷记卡费率不能同时为空;保留2位小数，最大值100.00，最小值0.00；&lt;font color&#x3D;&quot;green&quot;&gt;示例值：0.02&lt;/font&gt;
     // dto["debit_fee_rate"] = "test"
@@ -1013,7 +1013,7 @@ func get09dfb00816924c02A89b84c38187dc12() string {
     return string(dtoByte)
 }
 
-func getBea353f9B63248a3Bf6fE47377f04719() string {
+func get536cbea645164f7184efA650f9307d87() string {
     dto := make(map[string]interface{})
     // 代发业务类型
     // dto["surrogate_type"] = "test"
@@ -1041,7 +1041,7 @@ func getBea353f9B63248a3Bf6fE47377f04719() string {
     return string(dtoByte)
 }
 
-func get8afe8fe3Bc4c49c1A95eEe79d6f803da() string {
+func get068f9dc4D5434091Bc8b60db40165efa() string {
     dto := make(map[string]interface{})
     // 大额支付业务模式
     // dto["business_model"] = "test"
@@ -1065,10 +1065,10 @@ func get8afe8fe3Bc4c49c1A95eEe79d6f803da() string {
     return string(dtoByte)
 }
 
-func getAfeb06c064564cc98d8d79b347a8c14f() string {
+func getDaa3839eBe0e46b4B21638a6c9547ebd() string {
     dto := make(map[string]interface{})
     // 大额支付配置列表
-    // dto["large_amt_pay_config_info_list"] = get8afe8fe3Bc4c49c1A95eEe79d6f803da()
+    // dto["large_amt_pay_config_info_list"] = get068f9dc4D5434091Bc8b60db40165efa()
     // 交易手续费外扣huifuId交易手续费外扣时必填；&lt;font color&#x3D;&quot;green&quot;&gt;示例值：6666000108854952&lt;/font&gt;
     // dto["out_fee_huifu_id"] = "test"
     // 交易手续费外扣账户号交易手续费外扣时必填；&lt;font color&#x3D;&quot;green&quot;&gt;示例值：F00598602&lt;/font&gt;
@@ -1082,7 +1082,7 @@ func getAfeb06c064564cc98d8d79b347a8c14f() string {
     return string(dtoByte)
 }
 
-func getCb53226cDca44ebbAe7dE756e1debed2() string {
+func get10c8c47f05b74624895570778181b2b7() string {
     dto := make(map[string]interface{})
     // 代发复核开关
     // dto["agent_recheck_flag"] = ""
@@ -1095,71 +1095,112 @@ func getCb53226cDca44ebbAe7dE756e1debed2() string {
     return string(dtoByte)
 }
 
-func getEef1d490F57a4f67A0f3B6543371815d() string {
+func getCf7c2f193ca34496B745984ac4368396() interface{} {
     dto := make(map[string]interface{})
     // 操作人姓名银行名称非平安银行时，需填写；示例：张三
-    dto["user_name"] = "张三"
+    // dto["user_name"] = "test"
     // 操作人手机号银行名称非平安银行时，需填写；示例：13333333333
-    dto["operator_phone"] = "13800138000"
+    // dto["operator_phone"] = "test"
     // 付款方账号
-    dto["acct_no"] = "6222021001000000001"
+    // dto["acct_no"] = "test"
     // 付款方账户名称
-    dto["acct_name"] = "测试商户名称"
+    // dto["acct_name"] = "test"
     // 开户行联行号
-    dto["bank_branch_code"] = "102100099996"
+    // dto["bank_branch_code"] = "test"
     // 开户行行名
-    dto["bank_branch_name"] = "中国工商银行北京分行"
+    // dto["bank_branch_name"] = "test"
     // 签约申请生效日期银行名称非平安银行时，需填写；示例：20251219
-    dto["sign_start_date"] = "20260801"
+    // dto["sign_start_date"] = "test"
     // 签约申请失效日期银行名称非平安银行时，需填写；示例：20261219
-    dto["sign_end_date"] = "20270801"
+    // dto["sign_end_date"] = "test"
     // 机构编码
-    dto["org_code"] = "ORG1234567890"
+    // dto["org_code"] = "test"
     // 付款方账户类型
-    dto["acct_type"] = "10"
+    // dto["acct_type"] = ""
     // 附言
-    dto["remark"] = "测试附言"
-
-    dtoByte, _ := json.Marshal(dto)
-    return string(dtoByte)
-}
-
-func get3b43508e824b453d93de5c4912c3acae() interface{} {
-    dto := make(map[string]interface{})
-    // 捷行付手续费外扣汇付ID捷行付设置手续费时必填；&lt;font color&#x3D;&quot;green&quot;&gt;示例值：6666000108854952&lt;/font&gt;
-    dto["out_fee_huifuid"] = "6666000109488660"
-    // 捷行付手续费扣款账户类型捷行付手续费外扣时必填；01-基本户(默认)，05-充值户；&lt;font color&#x3D;&quot;green&quot;&gt;示例值：01&lt;/font&gt;
-    dto["out_fee_acct_type"] = "01"
-    // 虚拟卡开卡手续费（元）
-    dto["open_card_fix_fee"] = "10.00"
-    // 虚拟卡额度发放手续费（%）
-    dto["quota_issue_fee_rate"] = "1.00"
-    // 捷行付手续费内外扣标记
-    dto["out_fee_flag"] = "1"
+    // dto["remark"] = ""
 
     return dto;
 }
 
-func getD674aec115c143c9B71083a74f147d46() string {
+func getE25baa49A6c4414f8e611565226b1a4a() interface{} {
+    dto := make(map[string]interface{})
+    // 捷行付手续费外扣汇付ID捷行付设置手续费时必填；&lt;font color&#x3D;&quot;green&quot;&gt;示例值：6666000108854952&lt;/font&gt;
+    // dto["out_fee_huifuid"] = "test"
+    // 捷行付手续费扣款账户类型捷行付手续费外扣时必填；01-基本户(默认)，05-充值户；&lt;font color&#x3D;&quot;green&quot;&gt;示例值：01&lt;/font&gt;
+    // dto["out_fee_acct_type"] = "test"
+    // 虚拟卡开卡手续费（元）
+    // dto["open_card_fix_fee"] = ""
+    // 虚拟卡额度发放手续费（%）
+    // dto["quota_issue_fee_rate"] = ""
+    // 捷行付手续费内外扣标记
+    // dto["out_fee_flag"] = ""
+
+    return dto;
+}
+
+func getEdaa98e4774e4b859971Da9fc6332e32() interface{} {
     dto := make(map[string]interface{})
     // 账户类型
-    dto["acct_type"] = "2"
+    // dto["acct_type"] = "test"
     // 银行名称
-    dto["bank_name"] = "PINGAN"
+    // dto["bank_name"] = "test"
     // 银行账户信息当账户类型为银行账户时必填
-    dto["jxf_bank_info"] = getEef1d490F57a4f67A0f3B6543371815d()
+    // dto["jxf_bank_info"] = getCf7c2f193ca34496B745984ac4368396()
     // 付款确认请求URL付款确认标识为Y时，该字段必填
-    dto["pay_confirm_req_url"] = "https://example.com/callback"
+    // dto["pay_confirm_req_url"] = "test"
     // 手续费信息
-    dto["jxf_fee_info"] = get3b43508e824b453d93de5c4912c3acae()
+    // dto["jxf_fee_info"] = getE25baa49A6c4414f8e611565226b1a4a()
     // 付款确认标识
-    dto["pay_confirm_flag"] = "N"
+    // dto["pay_confirm_flag"] = ""
+
+    return dto;
+}
+
+func getB14ab932D35f4af08469238a685899a8() interface{} {
+    dto := make(map[string]interface{})
+    // 捷行付手续费外扣汇付ID捷行付设置手续费时必填；&lt;font color&#x3D;&quot;green&quot;&gt;示例值：6666000108854952&lt;/font&gt;
+    // dto["out_fee_huifuid"] = "test"
+    // 捷行付手续费扣款账户类型捷行付手续费外扣时必填；01-基本户(默认)，05-充值户；&lt;font color&#x3D;&quot;green&quot;&gt;示例值：01&lt;/font&gt;
+    // dto["out_fee_acct_type"] = "test"
+    // 虚拟卡开卡手续费（元）
+    // dto["open_card_fix_fee"] = ""
+    // 虚拟卡额度发放手续费（%）
+    // dto["quota_issue_fee_rate"] = ""
+    // 捷行付手续费内外扣标记
+    // dto["out_fee_flag"] = ""
+
+    return dto;
+}
+
+func get1ff17935Ce124ea3A7f37b95e1223e5e() interface{} {
+    dto := make(map[string]interface{})
+    // 付款背景介绍
+    // dto["payment_background"] = "test"
+    // 适用场景
+    // dto["apply_scenes"] = "test"
+    // 微信企业码手续费信息
+    // dto["jxf_fee_info"] = getB14ab932D35f4af08469238a685899a8()
+    // 微信商户号
+    // dto["sub_mch_id"] = ""
+
+    return dto;
+}
+
+func get1fee1440A59b480e8d38814ab6c803ad() string {
+    dto := make(map[string]interface{})
+    // 默认通道1-银行通道 2-微信企业码
+    // dto["default_channel"] = "test"
+    // 银行模式配置银行模式专属配置
+    // dto["jxf_bank_pay_info"] = getEdaa98e4774e4b859971Da9fc6332e32()
+    // 微信企业码模式配置微信企业码模式配置
+    // dto["wx_ent_pay_info"] = get1ff17935Ce124ea3A7f37b95e1223e5e()
 
     dtoByte, _ := json.Marshal(dto)
     return string(dtoByte)
 }
 
-func get2424b59bFf3f443cB3bc8edd3432baca() interface{} {
+func getEe0e1b2836e1499098736e7ed04647a9() interface{} {
     dto := make(map[string]interface{})
     // 合单支付模式
     // dto["merge_pay_mode"] = "test"
@@ -1167,18 +1208,18 @@ func get2424b59bFf3f443cB3bc8edd3432baca() interface{} {
     return dto;
 }
 
-func get22097dc379e7400895eeC9034f1458da() string {
+func get3938447437a04efaA90e939ba89afeef() string {
     dto := make(map[string]interface{})
     // 合单支付开关
     // dto["merge_pay_flag"] = "test"
-    // 合单支付配置合单支付配置 （当合单支付开关为开时必填）
-    // dto["merge_pay_config"] = get2424b59bFf3f443cB3bc8edd3432baca()
+    // 请求流水号合单支付配置 （当合单支付开关为开时必填）
+    // dto["merge_pay_config"] = getEe0e1b2836e1499098736e7ed04647a9()
 
     dtoByte, _ := json.Marshal(dto)
     return string(dtoByte)
 }
 
-func get238cd6c60f394f1d838f553192f55a9b() string {
+func get74d949849ceb4f5c9c2fD9a0bc88a3ec() string {
     dto := make(map[string]interface{})
     // 手续费（%）
     // dto["fee_rate"] = "test"

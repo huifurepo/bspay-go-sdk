@@ -26,7 +26,7 @@ func V2UserBusiModifyRequestDemo() {
         // 汇付ID
         HuifuId:"6666000104896342",
         // 签约人信息当电子回单配置开关为开通时必填;当用户升级LV3，并且开通 取现、余额支付、账户充值或者延迟支付任一功能时必填
-        // SignUserInfo:get8c6a6015D7f242d280ea91037a895c04(),
+        // SignUserInfo:getAe6531f96a6645e8Af6dB3a05b60dd68(),
     }
     // 设置非必填字段
 	dgReq.ExtendInfos = getExtendInfos()
@@ -51,35 +51,35 @@ func getExtendInfos() map[string]interface{} {
     // 设置非必填字段
     extendInfoMap := make(map[string]interface{})
     // 结算信息配置列表
-    extendInfoMap["settle_config_list"] = getDaf980ec9cfc4ebcAe42Ddfb4033c1fc()
+    extendInfoMap["settle_config_list"] = get6a999c07770147b49d0a7ef747e283c1()
     // 结算卡信息
-    extendInfoMap["card_info"] = get82dc748f3f914fa88c8eFa10e7333be1()
+    extendInfoMap["card_info"] = get119d9d06793946e4A8035bedf7daa486()
     // 取现配置列表
-    extendInfoMap["cash_config"] = get10017e7c0e0c4ac5957f346e7118b6db()
+    extendInfoMap["cash_config"] = getC9ba697e1dab4fa891f6A519afd1ee8d()
     // 文件列表
-    extendInfoMap["file_list"] = get185a9529004440da8e111d6b73578723()
+    extendInfoMap["file_list"] = getDdc07dc4D89a4e329dc8A2352adf1675()
     // 延迟入账开关
     // extendInfoMap["delay_flag"] = ""
     // 异步请求地址
     extendInfoMap["async_return_url"] = "http://service.example.com/to/path"
     // 斗拱e账户功能配置
-    // extendInfoMap["elec_acct_config"] = get11c6c5a7D6754800A70d0e63198dd890()
+    // extendInfoMap["elec_acct_config"] = getF644554d248a4592B4b0C8cd27a43b68()
     // 电子回单配置
-    // extendInfoMap["elec_receipt_config"] = get31ceb9266d294933Abe89c6d8c000329()
+    // extendInfoMap["elec_receipt_config"] = get54a35ed7F541496fB7ebCaed888e8e1a()
     // 用户等级
     // extendInfoMap["account_level"] = ""
     // 余额支付配置
-    // extendInfoMap["balance_pay_config"] = get0c8dbe1d6c9342c1B2b9E22ead8d910c()
+    // extendInfoMap["balance_pay_config"] = get1413798b04784b8aB1b6Fe496dcfe208()
     // 账户充值配置
-    // extendInfoMap["account_recharge_config"] = get70c395d90e4a487cAf1b7b7edd7b7486()
+    // extendInfoMap["account_recharge_config"] = get94d5c7306c9c46e4Ba1e4d95a1b3c212()
     // 延迟交易配置
-    // extendInfoMap["delay_pay_config"] = get17249aefF9164ad08758Ff036082450b()
+    // extendInfoMap["delay_pay_config"] = get6b7705f0Ccb5405eBfe53264b02514e2()
     // 协议信息实体
-    // extendInfoMap["agreement_type"] = getBd4170cd74df4c37A78d0360d9cf5b62()
+    // extendInfoMap["agreement_type"] = getE891594138ca4d899c7dC8fafad11f75()
     return extendInfoMap
 }
 
-func getDaf980ec9cfc4ebcAe42Ddfb4033c1fc() string {
+func get6a999c07770147b49d0a7ef747e283c1() string {
     dto := make(map[string]interface{})
     // 开通状态
     dto["settle_status"] = "1"
@@ -119,7 +119,7 @@ func getDaf980ec9cfc4ebcAe42Ddfb4033c1fc() string {
     return string(dtoByte)
 }
 
-func get82dc748f3f914fa88c8eFa10e7333be1() string {
+func get119d9d06793946e4A8035bedf7daa486() string {
     dto := make(map[string]interface{})
     // 卡类型
     dto["card_type"] = "0"
@@ -152,7 +152,7 @@ func get82dc748f3f914fa88c8eFa10e7333be1() string {
     return string(dtoByte)
 }
 
-func get10017e7c0e0c4ac5957f346e7118b6db() string {
+func getC9ba697e1dab4fa891f6A519afd1ee8d() string {
     dto := make(map[string]interface{})
     // 开通状态
     dto["switch_state"] = "1"
@@ -180,7 +180,7 @@ func get10017e7c0e0c4ac5957f346e7118b6db() string {
     return string(dtoByte)
 }
 
-func get185a9529004440da8e111d6b73578723() string {
+func getDdc07dc4D89a4e329dc8A2352adf1675() string {
     dto := make(map[string]interface{})
     // 文件类型
     dto["file_type"] = "F02"
@@ -194,7 +194,7 @@ func get185a9529004440da8e111d6b73578723() string {
     return string(dtoByte)
 }
 
-func get406ca00bB52148e19ff89aa18b2f8549() string {
+func get769e2e89F9c242e3Ac091c7d0ca84db3() string {
     dto := make(map[string]interface{})
     // 银行所在省
     // dto["prov_id"] = "test"
@@ -226,7 +226,7 @@ func get406ca00bB52148e19ff89aa18b2f8549() string {
     return string(dtoByte)
 }
 
-func get11c6c5a7D6754800A70d0e63198dd890() string {
+func getF644554d248a4592B4b0C8cd27a43b68() string {
     dto := make(map[string]interface{})
     // 电子账户开关
     // dto["switch_state"] = "test"
@@ -241,7 +241,7 @@ func get11c6c5a7D6754800A70d0e63198dd890() string {
     // 电子账户开通状态
     // dto["bank_status"] = "test"
     // 银行卡信息
-    // dto["elec_card_list"] = get406ca00bB52148e19ff89aa18b2f8549()
+    // dto["elec_card_list"] = get769e2e89F9c242e3Ac091c7d0ca84db3()
     // 银行信息
     // dto["bank_message"] = ""
     // 中信签约短信流水号
@@ -253,7 +253,7 @@ func get11c6c5a7D6754800A70d0e63198dd890() string {
     return string(dtoByte)
 }
 
-func get31ceb9266d294933Abe89c6d8c000329() string {
+func get54a35ed7F541496fB7ebCaed888e8e1a() string {
     dto := make(map[string]interface{})
     // 电子回单开关
     // dto["switch_state"] = "test"
@@ -262,7 +262,7 @@ func get31ceb9266d294933Abe89c6d8c000329() string {
     return string(dtoByte)
 }
 
-func get8c6a6015D7f242d280ea91037a895c04() string {
+func getAe6531f96a6645e8Af6dB3a05b60dd68() string {
     dto := make(map[string]interface{})
     // 签约人类型
     // dto["type"] = "test"
@@ -277,7 +277,7 @@ func get8c6a6015D7f242d280ea91037a895c04() string {
     return string(dtoByte)
 }
 
-func get0c8dbe1d6c9342c1B2b9E22ead8d910c() string {
+func get1413798b04784b8aB1b6Fe496dcfe208() string {
     dto := make(map[string]interface{})
     // 手续费(%)
     // dto["fee_rate"] = "test"
@@ -296,7 +296,7 @@ func get0c8dbe1d6c9342c1B2b9E22ead8d910c() string {
     return string(dtoByte)
 }
 
-func get70c395d90e4a487cAf1b7b7edd7b7486() string {
+func get94d5c7306c9c46e4Ba1e4d95a1b3c212() string {
     dto := make(map[string]interface{})
     // 手续费(%)
     // dto["fee_rate"] = "test"
@@ -313,7 +313,7 @@ func get70c395d90e4a487cAf1b7b7edd7b7486() string {
     return string(dtoByte)
 }
 
-func get17249aefF9164ad08758Ff036082450b() string {
+func get6b7705f0Ccb5405eBfe53264b02514e2() string {
     dto := make(map[string]interface{})
     // 开通状态
     // dto["switch_state"] = "test"
@@ -322,7 +322,7 @@ func get17249aefF9164ad08758Ff036082450b() string {
     return string(dtoByte)
 }
 
-func getBd4170cd74df4c37A78d0360d9cf5b62() string {
+func getE891594138ca4d899c7dC8fafad11f75() string {
     dto := make(map[string]interface{})
     // 协议类型
     // dto["agreement_type"] = "test"

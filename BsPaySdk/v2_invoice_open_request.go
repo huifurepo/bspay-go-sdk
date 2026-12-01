@@ -26,7 +26,7 @@ type V2InvoiceOpenRequest struct {
     GoodsInfos string `json:"goods_infos" structs:"goods_infos"` // 开票商品信息
     EstateSales string `json:"estate_sales" structs:"estate_sales"` // 不动产销售特殊字段specialFlag为05时，必填；jsonArray格式
     EstateLease string `json:"estate_lease" structs:"estate_lease"` // 不动产租赁特殊字段specialFlag为16时，必填；jsonArray格式
-    OrderInfo string `json:"order_info" structs:"order_info"` // 交易订单信息jsonObject格式，订单信息（乐企联用，AT联用模式必填）
+    OrderInfos string `json:"order_infos" structs:"order_infos"` // 交易订单信息jsonArray格式，订单信息（乐企联用，AT联用模式必填）
 
 	ExtendInfos map[string]interface{} `json:"extend_infos" structs:"extend_infos"` // 扩展字段
 }

@@ -1,5 +1,5 @@
 /**
- * 商户微信支付宝ID查询
+ * 商户AT商户号查询
  *
  * @Author sdk-generator
  * @Description 汇付天下
@@ -13,6 +13,7 @@ type V2MerchantBusiMercodeQueryRequest struct {
     ReqDate string `json:"req_date" structs:"req_date"` // 请求日期
     ReqSeqId string `json:"req_seq_id" structs:"req_seq_id"` // 请求流水号
     PayWay string `json:"pay_way" structs:"pay_way"` // 入驻通道类型
+    FeeType string `json:"fee_type" structs:"fee_type"` // 费率类型
 
 	ExtendInfos map[string]interface{} `json:"extend_infos" structs:"extend_infos"` // 扩展字段
 }

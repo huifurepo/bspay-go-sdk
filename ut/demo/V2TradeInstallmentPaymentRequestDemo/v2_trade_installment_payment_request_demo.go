@@ -32,11 +32,11 @@ func V2TradeInstallmentPaymentRequestDemo() {
         // 商品描述
         GoodsDesc:"手机",
         // 安全信息
-        RiskCheckData:get1257a32f2ef14be2B961Db0c19b3d9f2(),
+        RiskCheckData:get3b0fef6d06604d26AbffA7e31aa7c084(),
         // 京东白条分期信息trans_type&#x3D;JDBT时，必填jsonObject字符串，京东白条分期相关信息通过该参数集上送
-        JdbtData:get8c5acd7aCf444fc2Bc680dd4aee003b4(),
+        JdbtData:get3ebb29245fa14cc8B62332c01fb31484(),
         // 银联聚分期信息trans_type&#x3D;YLJFQ-银联聚分期时，必填jsonObject字符串，银联聚分期相关信息通过该参数集上送
-        // YljfqData:getDddbce9400d34548Aa28C4b1e2065d66(),
+        // YljfqData:get71a9c8baBd18471cAfec986c4c37ca78(),
     }
     // 设置非必填字段
 	dgReq.ExtendInfos = getExtendInfos()
@@ -79,11 +79,11 @@ func getExtendInfos() map[string]interface{} {
     // 商户贴息标记
     // extendInfoMap["fq_mer_discount_flag"] = ""
     // 分账对象
-    extendInfoMap["acct_split_bunch"] = getD4fa236f35a2438d92a3E082b9201759()
+    extendInfoMap["acct_split_bunch"] = getBbb49b81Ed224d60B5a90888176feeed()
     return extendInfoMap
 }
 
-func get98bef6f0C9c94035A281E381ea90aa2e() interface{} {
+func getD52b713240fa4341Bb4bAefac1ec6f60() interface{} {
     dto := make(map[string]interface{})
     // 商户号
     dto["huifu_id"] = "6666000100000000"
@@ -98,20 +98,20 @@ func get98bef6f0C9c94035A281E381ea90aa2e() interface{} {
     return dtoList
 }
 
-func getD4fa236f35a2438d92a3E082b9201759() string {
+func getBbb49b81Ed224d60B5a90888176feeed() string {
     dto := make(map[string]interface{})
     // 百分比分账标志
     dto["percentage_flag"] = "Y"
     // 是否净值分账
     dto["is_clean_split"] = "N"
     // 分账明细
-    dto["acct_infos"] = get98bef6f0C9c94035A281E381ea90aa2e()
+    dto["acct_infos"] = getD52b713240fa4341Bb4bAefac1ec6f60()
 
     dtoByte, _ := json.Marshal(dto)
     return string(dtoByte)
 }
 
-func get1257a32f2ef14be2B961Db0c19b3d9f2() string {
+func get3b0fef6d06604d26AbffA7e31aa7c084() string {
     dto := make(map[string]interface{})
     // 经度
     dto["longitude"] = "126.630128"
@@ -126,14 +126,60 @@ func get1257a32f2ef14be2B961Db0c19b3d9f2() string {
     return string(dtoByte)
 }
 
-func get8c5acd7aCf444fc2Bc680dd4aee003b4() string {
+func get6e9ec526C42b4a02B5d32e43989f7c83() interface{} {
+    dto := make(map[string]interface{})
+    // 收货人姓名
+    // dto["name"] = "test"
+    // 收货省
+    // dto["province"] = "test"
+    // 收货市
+    // dto["city"] = "test"
+    // 收货区
+    // dto["county"] = "test"
+    // 收货地址
+    // dto["address"] = "test"
+    // 收货手机号
+    // dto["mobile"] = "test"
+
+    return dto;
+}
+
+func get5e9f5d56Efab4b79861f4984a8950387() interface{} {
+    dto := make(map[string]interface{})
+    // 消费场景
+    // dto["scene"] = "test"
+    // 配送方式
+    // dto["pickup"] = "test"
+    // 下单设备号
+    // dto["order_eid"] = "test"
+    // 下单账号
+    // dto["order_account"] = "test"
+    // 下单账号注册时间
+    // dto["acct_reg_time"] = "test"
+    // SN码
+    // dto["sn_code"] = "test"
+
+    return dto;
+}
+
+func get3ebb29245fa14cc8B62332c01fb31484() string {
     dto := make(map[string]interface{})
     // 商品数量
     dto["goods_num"] = "3"
+    // 商品名称
+    // dto["goods_name"] = "test"
+    // 商品类型
+    // dto["goods_type"] = "test"
+    // 商品单价
+    // dto["goods_price"] = "test"
     // 下单来源
     dto["order_source"] = "微信APP扫一扫"
     // 请求来源类型
     dto["order_source_type"] = "H5"
+    // 收货信息规则：风控信息.配送场景risk_info.pickup&#x3D;01时，必填jsonObject对象
+    // dto["receiver_info"] = get6e9ec526C42b4a02B5d32e43989f7c83()
+    // 风控信息
+    // dto["risk_info"] = get5e9f5d56Efab4b79861f4984a8950387()
     // 同步通知页面
     dto["callback_url"] = "https://www.baidu.com"
 
@@ -141,7 +187,7 @@ func get8c5acd7aCf444fc2Bc680dd4aee003b4() string {
     return string(dtoByte)
 }
 
-func get3e5c04694365421bA9f34d0688df02b4() interface{} {
+func getD43a0a91408f4a358a22Feea8a62c67e() interface{} {
     dto := make(map[string]interface{})
     // 证件类型
     // dto["certify_type"] = "test"
@@ -153,7 +199,7 @@ func get3e5c04694365421bA9f34d0688df02b4() interface{} {
     return dto;
 }
 
-func get5b725ca8698d42779af34d580d28300a() interface{} {
+func getEa0751c8F0904334910f35597cf55527() interface{} {
     dto := make(map[string]interface{})
     // 标记类型
     // dto["token_type"] = "test"
@@ -165,7 +211,7 @@ func get5b725ca8698d42779af34d580d28300a() interface{} {
     return dto;
 }
 
-func getDddbce9400d34548Aa28C4b1e2065d66() string {
+func get71a9c8baBd18471cAfec986c4c37ca78() string {
     dto := make(map[string]interface{})
     // 限定付款银行卡号原文最大为20位，密文最大长度为2048；使用斗拱公钥做RSA加密；限定付款银行卡号与限定付款银行卡号掩码仅需上送一个,若限定了卡号信息该笔订单无法在pay_info拉起支付页面更换卡号支付示例值：b9LE5RccVVLChrHgo9lvp……PhWhjKrWg2NPfbe0mkQ&#x3D;&#x3D;
     // dto["limit_pay_card_no"] = "test"
@@ -184,13 +230,13 @@ func getDddbce9400d34548Aa28C4b1e2065d66() string {
     // 门店名称用于前端展示商户门店名称。（需与store_info一起上送该字段，不能单独上送），不能超过15个汉字和字符
     // dto["store_name"] = "test"
     // 身份信息身份信息：场景标识为“01-实名认证”情况下，必须上送实名信息；场景标识为“02-联合登陆”下，可选上送。注：（1）实名认证场景下需同时上送姓名及证件号码（2）联合登录场景下可选上送姓名及证件号码（3）限定身份信息场景下必须上送姓名，证件号码可选上送，支持上送全量证件。
-    // dto["customer_info"] = get3e5c04694365421bA9f34d0688df02b4()
+    // dto["customer_info"] = getD43a0a91408f4a358a22Feea8a62c67e()
     // 商品详细信息
     // dto["body_info"] = ""
     // 同步通知页面
     // dto["callback_url"] = ""
     // 标记化支付信息
-    // dto["token_pay_info"] = get5b725ca8698d42779af34d580d28300a()
+    // dto["token_pay_info"] = getEa0751c8F0904334910f35597cf55527()
 
     dtoByte, _ := json.Marshal(dto)
     return string(dtoByte)

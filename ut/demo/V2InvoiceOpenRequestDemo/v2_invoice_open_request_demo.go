@@ -48,13 +48,13 @@ func V2InvoiceOpenRequestDemo() {
         // 原发票号码openType&#x3D;1时必填；参见[发票右上角](https://paas.huifu.com/open/doc/api/#/fp/api_fp_yanglitu.md)；&lt;font color&#x3D;&quot;green&quot;&gt;示例值：20685767&lt;/font&gt;
         OriIvcNumber:"150000020026",
         // 开票商品信息
-        GoodsInfos:getE39d35ceD1c946049c4a78abe4385b46(),
+        GoodsInfos:getD1fcc134C8d94816Abad0b9152862767(),
         // 不动产销售特殊字段specialFlag为05时，必填；jsonArray格式
-        // EstateSales:get3e2cef346688416b829072c10a9ceadd(),
+        // EstateSales:get6864982958ae4b9f8de2A59ec7b09685(),
         // 不动产租赁特殊字段specialFlag为16时，必填；jsonArray格式
-        // EstateLease:get47f6d2af90b840db984f379ab6303717(),
-        // 交易订单信息jsonObject格式，订单信息（乐企联用，AT联用模式必填）
-        // OrderInfo:get9f17cfb9260e4d8c9db3Ee08ada0cc13(),
+        // EstateLease:get81f5eb4e9af747d1B40fF827975f25d0(),
+        // 交易订单信息jsonArray格式，订单信息（乐企联用，AT联用模式必填）
+        OrderInfos:getAd75427321054450Bc9f8362ae4af648(),
     }
     // 设置非必填字段
 	dgReq.ExtendInfos = getExtendInfos()
@@ -105,7 +105,7 @@ func getExtendInfos() map[string]interface{} {
     // 红字信息表编号
     extendInfoMap["red_info_number"] = ""
     // 开票人信息
-    extendInfoMap["payer_info"] = getCa65c4309ca442c0A892037585b8e873()
+    extendInfoMap["payer_info"] = getBec4c18aBfe34857909c87d0a0988559()
     // 开票结果异步通知地址
     extendInfoMap["callback_url"] = "virgo://http://192.168.85.157:30031/sspm/testVirgo"
     // 强制开票标识
@@ -121,11 +121,11 @@ func getExtendInfos() map[string]interface{} {
     // 减按征税类型代码
     // extendInfoMap["reduced_tax_type"] = ""
     // 二手车信息
-    // extendInfoMap["used_car"] = get4095e83b0a9b46eeB3305641800925eb()
+    // extendInfoMap["used_car"] = get201739ce59e840a795106380c090f6c0()
     return extendInfoMap
 }
 
-func get6e4b3c323c4d4fa6Ae98414ce70f646a() interface{} {
+func get281ce70598b54c45A7ce515306928f19() interface{} {
     dto := make(map[string]interface{})
     // 加油站名称
     // dto["station"] = "test"
@@ -137,7 +137,7 @@ func get6e4b3c323c4d4fa6Ae98414ce70f646a() interface{} {
     return dto;
 }
 
-func getE39d35ceD1c946049c4a78abe4385b46() string {
+func getD1fcc134C8d94816Abad0b9152862767() string {
     dto := make(map[string]interface{})
     // 发票行性质
     dto["ivc_nature"] = "0"
@@ -156,7 +156,7 @@ func getE39d35ceD1c946049c4a78abe4385b46() string {
     // 金额(元)
     dto["trans_amt"] = "70.00"
     // 成品油信息乐企联用、AT乐企联用模式下成品油票种必传
-    // dto["oil_info"] = get6e4b3c323c4d4fa6Ae98414ce70f646a()
+    // dto["oil_info"] = get281ce70598b54c45A7ce515306928f19()
     // 规格型号
     dto["goods_model"] = ""
     // 计量单位
@@ -179,7 +179,7 @@ func getE39d35ceD1c946049c4a78abe4385b46() string {
     return string(dtoByte)
 }
 
-func getCa65c4309ca442c0A892037585b8e873() string {
+func getBec4c18aBfe34857909c87d0a0988559() string {
     dto := make(map[string]interface{})
     // 收款人
     dto["payee"] = "收款人"
@@ -192,7 +192,7 @@ func getCa65c4309ca442c0A892037585b8e873() string {
     return string(dtoByte)
 }
 
-func get3e2cef346688416b829072c10a9ceadd() string {
+func get6864982958ae4b9f8de2A59ec7b09685() string {
     dto := make(map[string]interface{})
     // 不动产地址
     // dto["addr"] = "test"
@@ -218,7 +218,7 @@ func get3e2cef346688416b829072c10a9ceadd() string {
     return string(dtoByte)
 }
 
-func get47f6d2af90b840db984f379ab6303717() string {
+func get81f5eb4e9af747d1B40fF827975f25d0() string {
     dto := make(map[string]interface{})
     // 不动产地址
     // dto["addr"] = "test"
@@ -240,7 +240,7 @@ func get47f6d2af90b840db984f379ab6303717() string {
     return string(dtoByte)
 }
 
-func getAbba899f2acf4386A7b6B14265184add() string {
+func getD628094c417c4194A739A4946734cdc6() string {
     dto := make(map[string]interface{})
     // 支付方式
     // dto["pay_way"] = ""
@@ -256,24 +256,25 @@ func getAbba899f2acf4386A7b6B14265184add() string {
     return string(dtoByte)
 }
 
-func get9f17cfb9260e4d8c9db3Ee08ada0cc13() string {
+func getAd75427321054450Bc9f8362ae4af648() string {
     dto := make(map[string]interface{})
     // 交易订单号
-    // dto["order_id"] = "test"
+    dto["order_id"] = "002900TOP4A260519173506P786ac13683b000015"
     // 交易金额示例值：1.00 单位元，is_dg_trans &#x3D; N，必填
-    // dto["amt"] = "test"
+    dto["amt"] = ""
     // 支付方式jsonArray格式，支付信息明细，is_dg_trans&#x3D;N时必填
-    // dto["pay_infos"] = getAbba899f2acf4386A7b6B14265184add()
+    dto["pay_infos"] = getD628094c417c4194A739A4946734cdc6()
     // 交易订单日期
-    // dto["order_date"] = ""
+    dto["order_date"] = "20260701"
     // 是否斗拱交易
-    // dto["is_dg_trans"] = ""
+    dto["is_dg_trans"] = ""
 
-    dtoByte, _ := json.Marshal(dto)
+    dtoList := [1]interface{}{dto}
+    dtoByte, _ := json.Marshal(dtoList)
     return string(dtoByte)
 }
 
-func get3cec4f3f754c4e91Ae1e5c32d003cd8c() string {
+func get792913fb8f5642dc8126Be4c55572e61() string {
     dto := make(map[string]interface{})
     // 车牌号码
     // dto["plate_number"] = ""
@@ -292,7 +293,7 @@ func get3cec4f3f754c4e91Ae1e5c32d003cd8c() string {
     return string(dtoByte)
 }
 
-func get4095e83b0a9b46eeB3305641800925eb() string {
+func get201739ce59e840a795106380c090f6c0() string {
     dto := make(map[string]interface{})
     // 二手车销售统一发票正向开票标识
     // dto["direction_type"] = ""
@@ -317,7 +318,7 @@ func get4095e83b0a9b46eeB3305641800925eb() string {
     // 卖方电话/自然人电话
     // dto["car_nature_ent_tell"] = ""
     // 车辆费基本信息集合
-    // dto["car_base_list"] = get3cec4f3f754c4e91Ae1e5c32d003cd8c()
+    // dto["car_base_list"] = get792913fb8f5642dc8126Be4c55572e61()
 
     dtoByte, _ := json.Marshal(dto)
     return string(dtoByte)
